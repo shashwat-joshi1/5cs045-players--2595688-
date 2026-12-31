@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;    
+    margin: 20px;
+    background-color: gainsboro;
+}
+
+h1 {
+    color: #1f3a5f;
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+}
+
+h4 {
+    text-decoration: underline;
+}
+
+
+button {
+    background-color: #1f3a5f;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+table, th, td {
+  border:1.5px solid black;
+  border-spacing: 2px;
+}
+
+th, td {
+  background-color: lightcyan;
+  padding: 15px;
+}
